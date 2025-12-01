@@ -35,7 +35,7 @@ while True:
     if not ret:
         break
 
-    # Miroir horizontal (plus naturel évite d'avoir les images inversées)
+    # Miroir horizontal (évite d'avoir les images inversées)
     frame = cv.flip(frame, 1)
 
     # c'est la partie detection de mouvment 
