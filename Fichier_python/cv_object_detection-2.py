@@ -1,3 +1,4 @@
+# Hugo PICARD & Teddy SAINT-GERMAIN
 import cv2 as cv
 import numpy as np
 import imutils
